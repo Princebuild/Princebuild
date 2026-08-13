@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi 👋, I'm Princebuild
 
-<!--
-**Princebuild/Princebuild** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Student  
+💻 Learning Java, C++, DSA & Git/GitHub  
+🚀 Aspiring Software Engineer
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- Java
+- C++
+- HTML & CSS
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Goals
+- Master Data Structures & Algorithms
+- Build real-world projects
+- Contribute to Open Source
+- Prepare for GATE
+
+## 📂 Projects
+- Portfolio Website
+- Coding & DSA Projects
+- GitHub Skills Projects
